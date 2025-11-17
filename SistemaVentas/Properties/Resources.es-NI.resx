@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Login.Title" xml:space="preserve">
+    <value>Bienvenido</value>
+  </data>
+  <data name="Login.Username" xml:space="preserve">
+    <value>Usuario</value>
+  </data>
+  <data name="Login.Password" xml:space="preserve">
+    <value>Contraseña</value>
+  </data>
+  <data name="Login.LoginButton" xml:space="preserve">
+    <value>Ingresar</value>
+  </data>
+  <data name="Login.ExitButton" xml:space="preserve">
+    <value>Salir</value>
+  </data>
+  <data name="Login.InvalidCredentials.Message" xml:space="preserve">
+    <value>No se encontraron coincidencias del usuario.</value>
+  </data>
+  <data name="Login.InvalidCredentials.Title" xml:space="preserve">
+    <value>Credenciales no válidas</value>
+  </data>
+  <data name="MDIMaster.UserLabel" xml:space="preserve">
+    <value>Usuario:</value>
+  </data>
+  <data name="MDIMaster.RoleLabel" xml:space="preserve">
+    <value>Rol:</value>
+  </data>
+  <data name="MDIMaster.StoreLabel" xml:space="preserve">
+    <value>Tienda:</value>
+  </data>
+  <data name="MDIMaster.ExitButton" xml:space="preserve">
+    <value>Salir</value>
+  </data>
+  <data name="MDIMaster.LogoutConfirmation.Message" xml:space="preserve">
+    <value>¿Desea cerrar sesión?</value>
+  </data>
+  <data name="MDIMaster.LogoutConfirmation.Title" xml:space="preserve">
+    <value>Confirmación</value>
+  </data>
+  <data name="MDIMaster.FormNotFound.Message" xml:space="preserve">
+    <value>Formulario no encontrado.</value>
+  </data>
+  <data name="MDIMaster.FormNotFound.Title" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="frmCategoria.NoRowSelected.Message" xml:space="preserve">
+    <value>Selecciona un registro de la lista.</value>
+  </data>
+  <data name="frmCategoria.NoRowSelected.Title" xml:space="preserve">
+    <value>Advertencia</value>
+  </data>
+  <data name="frmCategoria.DeleteConfirmation.Message" xml:space="preserve">
+    <value>¿Desea eliminar la categoría '{0}' permanentemente?</value>
+  </data>
+  <data name="frmCategoria.DeleteConfirmation.Title" xml:space="preserve">
+    <value>Confirmación</value>
+  </data>
+  <data name="frmCategoria.DeleteSuccess.Message" xml:space="preserve">
+    <value>La categoría '{0}' fue eliminada.</value>
+  </data>
+  <data name="frmCategoria.DeleteSuccess.Title" xml:space="preserve">
+    <value>Información</value>
+  </data>
+  <data name="frmCategoria.DeleteError.Message" xml:space="preserve">
+    <value>La categoría '{0}' no fue eliminada. La categoría se encuentra asignada a algún producto actualmente.</value>
+  </data>
+  <data name="frmCategoria.DeleteError.Title" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="frmProducto.NoRowSelected.Message" xml:space="preserve">
+    <value>Selecciona un registro de la lista.</value>
+  </data>
+  <data name="frmProducto.NoRowSelected.Title" xml:space="preserve">
+    <value>Advertencia</value>
+  </data>
+  <data name="frmProducto.DeleteConfirmation.Message" xml:space="preserve">
+    <value>¿Desea eliminar el producto '{0}' permanentemente?</value>
+  </data>
+  <data name="frmProducto.DeleteConfirmation.Title" xml:space="preserve">
+    <value>Confirmación</value>
+  </data>
+  <data name="frmProducto.DeleteSuccess.Message" xml:space="preserve">
+    <value>El producto '{0}' fue eliminado.</value>
+  </data>
+  <data name="frmProducto.DeleteSuccess.Title" xml:space="preserve">
+    <value>Información</value>
+  </data>
+  <data name="frmProducto.DeleteError.Message" xml:space="preserve">
+    <value>El producto '{0}' no fue eliminado. El producto se encuentra asignado a alguna venta actualmente.</value>
+  </data>
+  <data name="frmProducto.DeleteError.Title" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="frmProveedor.NoRowSelected.Message" xml:space="preserve">
+    <value>Selecciona un registro de la lista.</value>
+  </data>
+  <data name="frmProveedor.NoRowSelected.Title" xml:space="preserve">
+    <value>Advertencia</value>
+  </data>
+  <data name="frmProveedor.DeleteConfirmation.Message" xml:space="preserve">
+    <value>¿Desea eliminar el proveedor '{0}' permanentemente?</value>
+  </data>
+  <data name="frmProveedor.DeleteConfirmation.Title" xml:space="preserve">
+    <value>Confirmación</value>
+  </data>
+  <data name="frmProveedor.DeleteSuccess.Message" xml:space="preserve">
+    <value>El proveedor '{0}' fue eliminado.</value>
+  </data>
+  <data name="frmProveedor.DeleteSuccess.Title" xml:space="preserve">
+    <value>Información</value>
+  </data>
+  <data name="frmProveedor.DeleteError.Message" xml:space="preserve">
+    <value>El proveedor '{0}' no fue eliminado. El proveedor se encuentra asignado a algunas compras actualmente.</value>
+  </data>
+  <data name="frmProveedor.DeleteError.Title" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="frmRol.NoRowSelected.Message" xml:space="preserve">
+    <value>Selecciona un registro de la lista.</value>
+  </data>
+  <data name="frmRol.NoRowSelected.Title" xml:space="preserve">
+    <value>Advertencia</value>
+  </data>
+  <data name="frmRol.DeleteConfirmation.Message" xml:space="preserve">
+    <value>¿Desea eliminar el rol '{0}' permanentemente?</value>
+  </data>
+  <data name="frmRol.DeleteConfirmation.Title" xml:space="preserve">
+    <value>Confirmación</value>
+  </data>
+  <data name="frmRol.DeleteSuccess.Message" xml:space="preserve">
+    <value>El rol '{0}' fue eliminado.</value>
+  </data>
+  <data name="frmRol.DeleteSuccess.Title" xml:space="preserve">
+    <value>Información</value>
+  </data>
+  <data name="frmRol.DeleteError.Message" xml:space="preserve">
+    <value>El rol '{0}' no fue eliminado. El rol se encuentra asignado a algún usuario actualmente.</value>
+  </data>
+  <data name="frmRol.DeleteError.Title" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="frmTienda.NoRowSelected.Message" xml:space="preserve">
+    <value>Selecciona un registro de la lista.</value>
+  </data>
+  <data name="frmTienda.NoRowSelected.Title" xml:space="preserve">
+    <value>Advertencia</value>
+  </data>
+  <data name="frmTienda.DeleteConfirmation.Message" xml:space="preserve">
+    <value>¿Desea eliminar la tienda '{0}' permanentemente?</value>
+  </data>
+  <data name="frmTienda.DeleteConfirmation.Title" xml:space="preserve">
+    <value>Confirmación</value>
+  </data>
+  <data name="frmTienda.DeleteSuccess.Message" xml:space="preserve">
+    <value>La tienda '{0}' fue eliminada.</value>
+  </data>
+  <data name="frmTienda.DeleteSuccess.Title" xml:space="preserve">
+    <value>Información</value>
+  </data>
+  <data name="frmTienda.DeleteError.Message" xml:space="preserve">
+    <value>La tienda '{0}' no fue eliminada. La tienda se encuentra asignada a algunos usuarios actualmente.</value>
+  </data>
+  <data name="frmTienda.DeleteError.Title" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="frmUsuario.NoRowSelected.Message" xml:space="preserve">
+    <value>Selecciona un registro de la lista.</value>
+  </data>
+  <data name="frmUsuario.NoRowSelected.Title" xml:space="preserve">
+    <value>Advertencia</value>
+  </data>
+  <data name="frmUsuario.DeleteConfirmation.Message" xml:space="preserve">
+    <value>¿Desea eliminar el usuario '{0}' permanentemente?</value>
+  </data>
+  <data name="frmUsuario.DeleteConfirmation.Title" xml:space="preserve">
+    <value>Confirmación</value>
+  </data>
+  <data name="frmUsuario.DeleteSuccess.Message" xml:space="preserve">
+    <value>El usuario '{0}' fue eliminado.</value>
+  </data>
+  <data name="frmUsuario.DeleteSuccess.Title" xml:space="preserve">
+    <value>Información</value>
+  </data>
+  <data name="frmUsuario.DeleteError.Message" xml:space="preserve">
+    <value>El usuario '{0}' no fue eliminado. El usuario se encuentra asignado a registro de ventas actualmente.</value>
+  </data>
+  <data name="frmUsuario.DeleteError.Title" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="frmCategoria.Title" xml:space="preserve">
+    <value>Mantenimiento de Categorías</value>
+  </data>
+  <data name="frmProducto.Title" xml:space="preserve">
+    <value>Mantenimiento de Productos</value>
+  </data>
+  <data name="frmProveedor.Title" xml:space="preserve">
+    <value>Mantenimiento de Proveedores</value>
+  </data>
+  <data name="frmRol.Title" xml:space="preserve">
+    <value>Mantenimiento de Roles</value>
+  </data>
+  <data name="frmTienda.Title" xml:space="preserve">
+    <value>Mantenimiento de Tiendas</value>
+  </data>
+  <data name="frmUsuario.Title" xml:space="preserve">
+    <value>Mantenimiento de Usuarios</value>
+  </data>
+</root>

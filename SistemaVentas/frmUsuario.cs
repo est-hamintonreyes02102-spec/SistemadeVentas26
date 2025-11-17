@@ -17,6 +17,7 @@ namespace SistemaVentas
         public frmUsuario()
         {
             InitializeComponent();
+            this.Text = Properties.Resources.frmUsuario_Title;
         }
         DataTable tablaUsuario = new DataTable();
 
@@ -128,7 +129,7 @@ namespace SistemaVentas
             }
             else
             {
-                MessageBox.Show("Selecciona un registro de la lista");
+                MessageBox.Show(Properties.Resources.frmUsuario_NoRowSelected_Message, Properties.Resources.frmUsuario_NoRowSelected_Title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
@@ -153,11 +154,10 @@ namespace SistemaVentas
                 mtnUsuario form = new mtnUsuario(oUsuario);
                 form.ShowDialog();
                 CargarDatos();
-
             }
             else
             {
-                MessageBox.Show("Selecciona un registro de la lista","Mensaje",MessageBoxButtons.OK,MessageBoxIcon.Exclamation);
+                MessageBox.Show(Properties.Resources.frmUsuario_NoRowSelected_Message, Properties.Resources.frmUsuario_NoRowSelected_Title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
     }
