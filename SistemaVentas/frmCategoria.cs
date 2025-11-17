@@ -17,6 +17,7 @@ namespace SistemaVentas
         public frmCategoria()
         {
             InitializeComponent();
+            this.Text = Properties.Resources.frmCategoria_Title;
         }
         DataTable tablaCategoria = new DataTable();
         private void frmCategoria_Load(object sender, EventArgs e)
@@ -95,7 +96,7 @@ namespace SistemaVentas
             }
             else
             {
-                MessageBox.Show("Selecciona un registro de la lista");
+                MessageBox.Show(Properties.Resources.frmCategoria_NoRowSelected_Message, Properties.Resources.frmCategoria_NoRowSelected_Title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
@@ -109,27 +110,23 @@ namespace SistemaVentas
                 int IdCategoria = Convert.ToInt32(dgvCategoria.Rows[index].Cells["IdCategoria"].Value);
                 string NombreCategoria = Convert.ToString(dgvCategoria.Rows[index].Cells["Descripcion"].Value);
 
-                if (MessageBox.Show(string.Format("{0} '{1}' {2}", "¿Desea eliminar la categoria", NombreCategoria, "permanentemente?"), "Mensaje", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+                if (MessageBox.Show(string.Format(Properties.Resources.frmCategoria_DeleteConfirmation_Message, NombreCategoria), Properties.Resources.frmCategoria_DeleteConfirmation_Title, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
                 {
-
                     bool Respuesta = CD_Categoria.EliminarCategoria(IdCategoria);
                     if (Respuesta)
                     {
-                        MessageBox.Show(string.Format("{0} {1} {2}", "La Categoria", NombreCategoria, "fue eliminada"), "Mensaje", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show(string.Format(Properties.Resources.frmCategoria_DeleteSuccess_Message, NombreCategoria), Properties.Resources.frmCategoria_DeleteSuccess_Title, MessageBoxButtons.OK, MessageBoxIcon.Information);
                         CargarDatos();
                     }
                     else
                     {
-                        MessageBox.Show(string.Format("{0} {1} {2} \n{3}", "La categoria", NombreCategoria, "no fue eliminada.", "La categoria se encuentra asignado a algun producto actualmente"), "Mensaje", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                        MessageBox.Show(string.Format(Properties.Resources.frmCategoria_DeleteError_Message, NombreCategoria), Properties.Resources.frmCategoria_DeleteError_Title, MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                     }
-
                 }
-
-
             }
             else
             {
-                MessageBox.Show("Selecciona un registro de la lista");
+                MessageBox.Show(Properties.Resources.frmCategoria_NoRowSelected_Message, Properties.Resources.frmCategoria_NoRowSelected_Title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 

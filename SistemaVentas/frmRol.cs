@@ -17,6 +17,7 @@ namespace SistemaVentas
         public frmRol()
         {
             InitializeComponent();
+            this.Text = Properties.Resources.frmRol_Title;
         }
         DataTable tablaRol = new DataTable();
         
@@ -105,7 +106,7 @@ namespace SistemaVentas
             }
             else
             {
-                MessageBox.Show("Selecciona un registro de la lista");
+                MessageBox.Show(Properties.Resources.frmRol_NoRowSelected_Message, Properties.Resources.frmRol_NoRowSelected_Title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
@@ -117,29 +118,25 @@ namespace SistemaVentas
                 int index = currentRow.Index;
 
                 int IdRol = Convert.ToInt32(dgvRol.Rows[index].Cells["IdRol"].Value);
-                string NombreTienda = Convert.ToString(dgvRol.Rows[index].Cells["Descripcion"].Value);
+                string NombreRol = Convert.ToString(dgvRol.Rows[index].Cells["Descripcion"].Value);
 
-                if (MessageBox.Show(string.Format("{0} '{1}' {2}", "¿Desea eliminar el Rol", NombreTienda, "permanentemente?"), "Mensaje", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+                if (MessageBox.Show(string.Format(Properties.Resources.frmRol_DeleteConfirmation_Message, NombreRol), Properties.Resources.frmRol_DeleteConfirmation_Title, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
                 {
-
                     bool Respuesta = CD_Rol.EliminarRol(IdRol);
                     if (Respuesta)
                     {
-                        MessageBox.Show(string.Format("{0} {1} {2}", "El rol", NombreTienda, "fue eliminado"), "Mensaje", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show(string.Format(Properties.Resources.frmRol_DeleteSuccess_Message, NombreRol), Properties.Resources.frmRol_DeleteSuccess_Title, MessageBoxButtons.OK, MessageBoxIcon.Information);
                         CargarDatos();
                     }
                     else
                     {
-                        MessageBox.Show(string.Format("{0} {1} {2} \n{3}", "El rol", NombreTienda, "no fue eliminado.", "El rol se encuentra asignado a algun usuario actualmente"), "Mensaje", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                        MessageBox.Show(string.Format(Properties.Resources.frmRol_DeleteError_Message, NombreRol), Properties.Resources.frmRol_DeleteError_Title, MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                     }
-
                 }
-
-
             }
             else
             {
-                MessageBox.Show("Selecciona un registro de la lista");
+                MessageBox.Show(Properties.Resources.frmRol_NoRowSelected_Message, Properties.Resources.frmRol_NoRowSelected_Title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
     }
