@@ -105,13 +105,12 @@ namespace SistemaVentas
             }
             else
             {
-                MessageBox.Show("Selecciona un registro de la lista");
+                MessageBox.Show(Properties.Resources.frmProveedor_NoRowSelected_Message, Properties.Resources.frmProveedor_NoRowSelected_Title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
         private void btnEliminar_Click(object sender, EventArgs e)
         {
-
             if (dgvProveedor.SelectedRows.Count > 0)
             {
                 DataGridViewRow currentRow = dgvProveedor.SelectedRows[0];
@@ -120,27 +119,23 @@ namespace SistemaVentas
                 int IdProveedor = Convert.ToInt32(dgvProveedor.Rows[index].Cells["IdProveedor"].Value);
                 string NombreProveedor = Convert.ToString(dgvProveedor.Rows[index].Cells["RazonSocial"].Value);
 
-                if (MessageBox.Show(string.Format("{0} '{1}' {2}", "¿Desea eliminar el Proveedor", NombreProveedor, "permanentemente?"), "Mensaje", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+                if (MessageBox.Show(string.Format(Properties.Resources.frmProveedor_DeleteConfirmation_Message, NombreProveedor), Properties.Resources.frmProveedor_DeleteConfirmation_Title, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
                 {
-
-                    bool Respuesta = CD_Tienda.EliminarTienda(IdProveedor);
+                    bool Respuesta = CD_Proveedor.EliminarProveedor(IdProveedor);
                     if (Respuesta)
                     {
-                        MessageBox.Show(string.Format("{0} {1} {2}", "El Proveedor", NombreProveedor, "fue eliminado"), "Mensaje", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show(string.Format(Properties.Resources.frmProveedor_DeleteSuccess_Message, NombreProveedor), Properties.Resources.frmProveedor_DeleteSuccess_Title, MessageBoxButtons.OK, MessageBoxIcon.Information);
                         CargarDatos();
                     }
                     else
                     {
-                        MessageBox.Show(string.Format("{0} {1} {2} \n{3}", "El proveedor", NombreProveedor, "no fue eliminado.", "El proveedor se encuentra asignada a algunas compras actualmente"), "Mensaje", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                        MessageBox.Show(string.Format(Properties.Resources.frmProveedor_DeleteError_Message, NombreProveedor), Properties.Resources.frmProveedor_DeleteError_Title, MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                     }
-
                 }
-
-
             }
             else
             {
-                MessageBox.Show("Selecciona un registro de la lista");
+                MessageBox.Show(Properties.Resources.frmProveedor_NoRowSelected_Message, Properties.Resources.frmProveedor_NoRowSelected_Title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 

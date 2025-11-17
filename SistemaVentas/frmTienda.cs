@@ -113,7 +113,7 @@ namespace SistemaVentas
             }
             else
             {
-                MessageBox.Show("Selecciona un registro de la lista");
+                MessageBox.Show(Properties.Resources.frmTienda_NoRowSelected_Message, Properties.Resources.frmTienda_NoRowSelected_Title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
@@ -127,27 +127,23 @@ namespace SistemaVentas
                 int IdTienda = Convert.ToInt32(dgvTienda.Rows[index].Cells["IdTienda"].Value);
                 string NombreTienda = Convert.ToString(dgvTienda.Rows[index].Cells["Nombre"].Value);
 
-                if (MessageBox.Show(string.Format("{0} '{1}' {2}","¿Desea eliminar la tienda" , NombreTienda,"permanentemente?"), "Mensaje", MessageBoxButtons.YesNo,MessageBoxIcon.Question) == DialogResult.Yes)
+                if (MessageBox.Show(string.Format(Properties.Resources.frmTienda_DeleteConfirmation_Message, NombreTienda), Properties.Resources.frmTienda_DeleteConfirmation_Title, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
                 {
-
                     bool Respuesta = CD_Tienda.EliminarTienda(IdTienda);
                     if (Respuesta)
                     {
-                        MessageBox.Show(string.Format("{0} {1} {2}", "La tienda", NombreTienda, "fue eliminada"), "Mensaje",MessageBoxButtons.OK,MessageBoxIcon.Information);
+                        MessageBox.Show(string.Format(Properties.Resources.frmTienda_DeleteSuccess_Message, NombreTienda), Properties.Resources.frmTienda_DeleteSuccess_Title, MessageBoxButtons.OK, MessageBoxIcon.Information);
                         CargarDatos();
                     }
                     else
                     {
-                        MessageBox.Show(string.Format("{0} {1} {2} \n{3}", "La tienda", NombreTienda, "no fue eliminada.","La tienda se encuentra asignada a algunos usuarios actualmente"), "Mensaje", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                        MessageBox.Show(string.Format(Properties.Resources.frmTienda_DeleteError_Message, NombreTienda), Properties.Resources.frmTienda_DeleteError_Title, MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                     }
-
                 }
-
-
             }
             else
             {
-                MessageBox.Show("Selecciona un registro de la lista");
+                MessageBox.Show(Properties.Resources.frmTienda_NoRowSelected_Message, Properties.Resources.frmTienda_NoRowSelected_Title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
     }
