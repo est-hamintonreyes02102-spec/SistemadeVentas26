@@ -17,6 +17,7 @@ namespace SistemaVentas
         public frmRol()
         {
             InitializeComponent();
+            this.Text = Properties.Resources.frmRol_Title;
         }
         DataTable tablaRol = new DataTable();
         

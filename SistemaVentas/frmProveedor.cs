@@ -17,6 +17,7 @@ namespace SistemaVentas
         public frmProveedor()
         {
             InitializeComponent();
+            this.Text = Properties.Resources.frmProveedor_Title;
         }
         DataTable tablaProveedor = new DataTable();
         private void frmProveedor_Load(object sender, EventArgs e)

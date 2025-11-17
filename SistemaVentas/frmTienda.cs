@@ -17,6 +17,7 @@ namespace SistemaVentas
         public frmTienda()
         {
             InitializeComponent();
+            this.Text = Properties.Resources.frmTienda_Title;
         }
 
         DataTable tablaTienda = new DataTable();

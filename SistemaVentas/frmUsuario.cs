@@ -17,6 +17,7 @@ namespace SistemaVentas
         public frmUsuario()
         {
             InitializeComponent();
+            this.Text = Properties.Resources.frmUsuario_Title;
         }
         DataTable tablaUsuario = new DataTable();
 

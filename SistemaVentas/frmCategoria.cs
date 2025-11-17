@@ -17,6 +17,7 @@ namespace SistemaVentas
         public frmCategoria()
         {
             InitializeComponent();
+            this.Text = Properties.Resources.frmCategoria_Title;
         }
         DataTable tablaCategoria = new DataTable();
         private void frmCategoria_Load(object sender, EventArgs e)

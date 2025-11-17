@@ -19,6 +19,7 @@ namespace SistemaVentas
         public frmProducto()
         {
             InitializeComponent();
+            this.Text = Properties.Resources.frmProducto_Title;
         }
 
         private void frmProducto_Load(object sender, EventArgs e)

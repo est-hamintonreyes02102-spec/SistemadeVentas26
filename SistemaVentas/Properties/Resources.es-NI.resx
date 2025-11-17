@@ -230,4 +230,22 @@
   <data name="frmUsuario.DeleteError.Title" xml:space="preserve">
     <value>Error</value>
   </data>
+  <data name="frmCategoria.Title" xml:space="preserve">
+    <value>Mantenimiento de Categorías</value>
+  </data>
+  <data name="frmProducto.Title" xml:space="preserve">
+    <value>Mantenimiento de Productos</value>
+  </data>
+  <data name="frmProveedor.Title" xml:space="preserve">
+    <value>Mantenimiento de Proveedores</value>
+  </data>
+  <data name="frmRol.Title" xml:space="preserve">
+    <value>Mantenimiento de Roles</value>
+  </data>
+  <data name="frmTienda.Title" xml:space="preserve">
+    <value>Mantenimiento de Tiendas</value>
+  </data>
+  <data name="frmUsuario.Title" xml:space="preserve">
+    <value>Mantenimiento de Usuarios</value>
+  </data>
 </root>
