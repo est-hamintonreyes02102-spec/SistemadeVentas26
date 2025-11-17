@@ -161,9 +161,9 @@ namespace SistemaVentas
                 row.Cells["Producto"].Value = txtProductoNombre.Text.ToString();
                 row.Cells["Descripción"].Value = txtProductoDescripcion.Text.Trim();
                 row.Cells["PrecioUnidad"].Value = txtPrecioUnidad.Text.Trim();
-                row.Cells["Precio Unidad"].Value = string.Format("S/.{0}", txtPrecioUnidad.Text.Trim());
+                row.Cells["Precio Unidad"].Value = string.Format("C${0}", txtPrecioUnidad.Text.Trim());
                 row.Cells["ImporteTotal"].Value = float.Parse(txtCantidad.Value.ToString()) * float.Parse(txtPrecioUnidad.Text.Trim());
-                row.Cells["Importe Total"].Value = string.Format("S/.{0}", float.Parse(txtCantidad.Value.ToString()) * float.Parse(txtPrecioUnidad.Text.Trim()));
+                row.Cells["Importe Total"].Value = string.Format("C${0}", float.Parse(txtCantidad.Value.ToString()) * float.Parse(txtPrecioUnidad.Text.Trim()));
 
                 
                 txtIdProducto.Text = "0";

@@ -19,6 +19,7 @@ namespace SistemaVentas
         public frmProducto()
         {
             InitializeComponent();
+            this.Text = Properties.Resources.frmProducto_Title;
         }
 
         private void frmProducto_Load(object sender, EventArgs e)
@@ -115,7 +116,7 @@ namespace SistemaVentas
             }
             else
             {
-                MessageBox.Show("Selecciona un registro de la lista");
+                MessageBox.Show(Properties.Resources.frmProducto_NoRowSelected_Message, Properties.Resources.frmProducto_NoRowSelected_Title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
@@ -129,27 +130,23 @@ namespace SistemaVentas
                 int IdProducto = Convert.ToInt32(dgvProducto.Rows[index].Cells["IdProducto"].Value);
                 string NombreProducto = Convert.ToString(dgvProducto.Rows[index].Cells["Nombre"].Value);
 
-                if (MessageBox.Show(string.Format("{0} '{1}' {2}", "¿Desea eliminar el producto", NombreProducto, "permanentemente?"), "Mensaje", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+                if (MessageBox.Show(string.Format(Properties.Resources.frmProducto_DeleteConfirmation_Message, NombreProducto), Properties.Resources.frmProducto_DeleteConfirmation_Title, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
                 {
-
                     bool Respuesta = CD_Producto.EliminarProducto(IdProducto);
                     if (Respuesta)
                     {
-                        MessageBox.Show(string.Format("{0} {1} {2}", "El producto", NombreProducto, "fue eliminado"), "Mensaje", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show(string.Format(Properties.Resources.frmProducto_DeleteSuccess_Message, NombreProducto), Properties.Resources.frmProducto_DeleteSuccess_Title, MessageBoxButtons.OK, MessageBoxIcon.Information);
                         CargarDatos();
                     }
                     else
                     {
-                        MessageBox.Show(string.Format("{0} {1} {2} \n{3}", "El producto", NombreProducto, "no fue eliminado.", "El producto se encuentra asignado a alguna venta actualmente"), "Mensaje", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                        MessageBox.Show(string.Format(Properties.Resources.frmProducto_DeleteError_Message, NombreProducto), Properties.Resources.frmProducto_DeleteError_Title, MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                     }
-
                 }
-
-
             }
             else
             {
-                MessageBox.Show("Selecciona un registro de la lista");
+                MessageBox.Show(Properties.Resources.frmProducto_NoRowSelected_Message, Properties.Resources.frmProducto_NoRowSelected_Title, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
     }
